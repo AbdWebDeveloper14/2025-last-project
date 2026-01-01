@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Year in Code – 2025</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PROGRESS BAR -->
+<div id="progressBar"></div>
+
+<!-- PARTICLE CANVAS -->
+<canvas id="particles"></canvas>
+
+<!-- GLOW ELEMENT -->
+<div class="glow"></div>
+
+<!-- FLOATING TECH ICONS -->
+<div class="floating-icons">
+    <span>⚛</span>
+    <span>💻</span>
+    <span>{ }</span>
+    <span>⚙</span>
+    <span>JS</span>
+    <span>HTML</span>
+</div>
+
+<!-- CONTAINER -->
+<div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1></h1>
+        <p>Consistency • Growth • Code</p>
+        <div class="stats">
+            <div class="stat"><h2 id="projects">0 <span>+</span></h2><p>Projects</p></div>
+            <div class="stat"><h2 id="hours">0</h2><p>Hours</p></div>
+            <div class="stat"><h2 id="skills">0</h2><p>Skills</p></div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <h2 class="section-title">Relive My 2025</h2>
+    <section class="timeline">
+        <div class="timeline-item reveal" onclick="showDetail(0)">Jan – JavaScript</div>
+        <div class="timeline-item reveal" onclick="showDetail(1)">Feb – Python</div>
+        <div class="timeline-item reveal" onclick="showDetail(2)">Mar – Expense Tracker</div>
+        <div class="timeline-item reveal" onclick="showDetail(3)">Jun – DOM Mastery</div>
+        <div class="timeline-item reveal" onclick="showDetail(4)">Sep – School System</div>
+    </section>
+    <div id="timelineDetail" class="card reveal">Click any month to relive the moment 🚀</div>
+
+    <!-- SKILLS -->
+    <h2 class="section-title">Skill Power</h2>
+    <section>
+        <div class="skill reveal">
+            <span><p>HTML</p><p>90%</p></span>
+            <div class="bar"><div class="fill" data-fill="90%"></div></div>
+        </div>
+        <div class="skill reveal">
+            <span><p>CSS</p><p>90%</p></span>
+            <div class="bar"><div class="fill" data-fill="90%"></div></div>
+        </div>
+        <div class="skill reveal">
+            <span><p>JavaScript</p><p>95%</p></span>
+            <div class="bar"><div class="fill" data-fill="95%"></div></div>
+        </div>
+    </section>
+
+    <!-- PROJECTS / PATH CHOICE -->
+    <h2 class="section-title">Choose Your 2026 Path</h2>
+    <section class="projects">
+        <div class="card reveal pulse" onclick="choosePath('Frontend Master')">Frontend Master</div>
+        <div class="card reveal pulse" onclick="choosePath('Full Stack Dev')">Full Stack Dev</div>
+        <div class="card reveal pulse" onclick="choosePath('Freelancer')">Freelancer</div>
+    </section>
+    <p id="pathResult" class="quote"></p>
+
+    <!-- MESSAGE -->
+    <h2 class="section-title">Message to 2026 Me</h2>
+    <textarea id="message" placeholder="Write your future message..."></textarea>
+    <center>
+        <button onclick="saveMessage()">Save Message</button>
+    </center>
+
+    <!-- QUOTE -->
+    <div class="quote-section">
+         <p class="quote" id="quote">I didn’t quit. That’s my biggest win.</p>
+    </div>
+    <center>
+        <button onclick="newQuote()">Motivate Me</button>
+    </center>
+
+</div>
+
+<audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-select-click-1109.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
